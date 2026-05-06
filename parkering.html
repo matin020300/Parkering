@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <title>Parkeringssystem</title>
+    <link rel="stylesheet" href="parkering.css">
+</head>
+<body>
+
+<h1>Parkeringssystem 🚗</h1>
+
+<input type="text" id="plate" placeholder="Skriv inn skiltnummer">
+<button onclick="registrer()">Registrer parkering</button>
+
+<p id="melding"></p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Skiltnummer</th>
+            <th>Tidspunkt</th>
+        </tr>
+    </thead>
+    <tbody id="liste"></tbody>
+</table>
+
+<script src="parkering.js"></script>
+</body>
+</html>
